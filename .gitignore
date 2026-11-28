@@ -41,3 +41,9 @@ Thumbs.db
 .mypy_cache/
 .ruff_cache/
 .ipynb_checkpoints/
+
+# Local archives, model checkpoints and vector database
+*.tar
+*.tar.gz
+**/bert_results/
+**/chroma_db/
